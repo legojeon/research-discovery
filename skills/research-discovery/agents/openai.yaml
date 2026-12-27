@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Discovery"
+  short_description: "Compare research ideas with prior work and venue scope"
+  default_prompt: "Use $research-discovery to explore mmWave radar ideas for UbiComp, MobiSys and SenSys. Compare the closest papers, the remaining differences and official venue scope in Korean."

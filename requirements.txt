@@ -1,0 +1,9 @@
+# Python 3.11. Direct dependencies for the three research skills and local inference.
+requests>=2.32,<3
+feedparser>=6,<7
+openreview-py>=1.40,<3
+beautifulsoup4>=4.12,<5
+PyMuPDF>=1.24,<3
+numpy==2.4.6
+onnxruntime==1.32.0
+tokenizers==0.21.4
